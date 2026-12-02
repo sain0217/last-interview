@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Last Interview: Campaign Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- top ticker -->
+    <div class="ticker mono">Spring internships ★ Algonquin Advertising ★ Spring '27 ★ The ready ones ★ Spring internships ★ Algonquin Advertising ★ Spring '27</div>
+
+    <header>
+        <div class="logo-group">
+            <p class="logo display">THE LAST INTERVIEW</p>
+            <p class="mono">Issue 01 · The Intern Issue</p>
+        </div>
+        <a class="btn" href="#request">Request an intern</a>
+    </header>
+
+    <!-- hero -->
+    <section class="hero">
+        <div class="hero-text">
+            <p class="mono">Cover story</p>
+            <h1 class="display">Your last intern interview was a mess.</h1>
+            <p class="tagline serif">Skip to the good one.</p>
+            <p class="intro">You don't hate interns. You hate wasting the hour. Algonquin Advertising students walk in with the research done and a fix for the thing keeping you up.</p>
+            <div class="hero-links">
+                <a class="btn" href="#request">Request a spring intern</a>
+                <a class="mono" href="#interviews">Watch the submissions ↓</a>
+            </div>
+        </div>
+
+        <div class="hero-photo">
+            <div class="polaroid">
+                <div class="video-box portrait">
+                    <p class="mono">[PICTURE: Nathalie]</p>
+                    <img src="images/IMG_4128.PNG" alt="Nathalie">
+                </div>
+                <p class="caption serif">Submission #2. Hired immediately.</p>
+            </div>
+            <p class="sticker display">CANCEL THE REST</p>
+        </div>
+    </section>
+
+    <!-- pink ticker -->
+    <div class="ticker pink-ticker mono">Hi, I'm Ngandu ★ Wrong company ★ 2% battery ★ Next. ★ Hi, I'm Ngandu ★ Wrong company ★ 2% battery ★ Next.</div>
+
+    <!-- the two interviews -->
+    <section id="interviews">
+        <header class="section-heading">
+            <p class="mono">Press play</p>
+            <h2 class="display">Two interviews. <span class="serif">One hire.</span></h2>
+            <p class="mono">One-way video interviews: pre-recorded answers, no interviewer in the room.</p>
+        </header>
+
+        <div class="cards">
+
+            <article class="card tilt-left">
+                <div class="video-box">
+                    <svg class="play-icon" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Play">
+                        <circle cx="24" cy="24" r="22"></circle>
+                        <path d="M19 14l16 10-16 10z"></path>
+                    </svg>
+                    <p class="mono">[PRE-RECORDED: Ngandu]</p>
+                    <video controls src="videos/interview clip.ngandu.mp4" poster="images/interview-1.jpg"></video>
+                </div>
+                <p class="mono">Submission #1</p>
+                <p class="quote display">"I do have a portfolio, but I can't share my screen right now because my laptop is on 2%."</p>
+                <p>Excited for Northbridge. This is not Northbridge. Loves Instagram, YouTube and TikTok. No charger, about 30 seconds of battery left.</p>
+                <p class="score mono">Score: 2/10. Wrong company, 2% battery. Next.</p>
+            </article>
+
+            <article class="card winner tilt-slight">
+                <div class="video-box">
+                    <svg class="play-icon" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Play">
+                        <circle cx="24" cy="24" r="22"></circle>
+                        <path d="M19 14l16 10-16 10z"></path>
+                    </svg>
+                    <p class="mono">[PRE-RECORDED: Nathalie]</p>
+                    <video controls src="videos/interview clip.natalie.mp4" poster="images/interview-2.jpg"></video>
+                </div>
+                <p class="mono">Submission #2 · Algonquin</p>
+                <p class="quote display">"I looked at your last three campaigns. Here's what's missing."</p>
+                <p>Every question answered. Research done. A suggestion for the brand, included.</p>
+                <p class="score mono">Score: 10/10. Cancel the rest.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- why algonquin -->
+    <section id="why">
+        <header class="section-heading">
+            <p class="mono">Why Algonquin</p>
+            <h2 class="display">Walk-in ready. <span class="serif">Solution first.</span></h2>
+        </header>
+
+        <div class="reasons">
+            <div class="reason">
+                <h3 class="display">01 They do the homework</h3>
+                <p>Campaigns, socials, reviews. They know your brand before they sit down.</p>
+            </div>
+            <div class="reason">
+                <h3 class="display">02 They bring ideas</h3>
+                <p>Strategy and creative thinking aimed at a real problem on your desk.</p>
+            </div>
+            <div class="reason">
+                <h3 class="display">03 They're fluent</h3>
+                <p>Strategy, copy, design, social and video, on the platforms your audience actually uses.</p>
+            </div>
+            <div class="reason last">
+                <h3 class="display">04 It's low risk</h3>
+                <p>A defined term, a defined scope and college support behind every placement.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- request form -->
+    <section id="request">
+        <header class="section-heading">
+            <p class="mono">Request an intern</p>
+            <h2 class="display">Hire the one <span class="serif">who's ready.</span></h2>
+            <p class="form-intro">Two minutes. No wasted hour.</p>
+        </header>
+
+        <form>
+            <div class="field">
+                <label for="name">Name</label>
+                <input id="name" type="text" placeholder="Your name">
+            </div>
+            <div class="field">
+                <label for="org">Organization</label>
+                <input id="org" type="text" placeholder="Agency, association or department">
+            </div>
+            <div class="field">
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="you@company.com">
+            </div>
+            <div class="field">
+                <label for="need">What's piling up?</label>
+                <select id="need">
+                    <option>Strategy</option>
+                    <option>Copywriting</option>
+                    <option>Design</option>
+                    <option>Social media</option>
+                    <option>Video</option>
+                </select>
+            </div>
+        </form>
+        <div>
+            <button class="btn" type="button">Request a spring intern</button>
+        </div>
+    </section>
+
+    <footer class="mono">
+        <p>Algonquin Advertising · Spring '27</p>
+        <p>Made by students on a $0 budget. This site is the proof.</p>
+    </footer>
+
+</body>
+</html>
